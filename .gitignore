@@ -1,0 +1,16 @@
+# ── 저장소에는 맨 위 폴더의 파일만 올림: 모든 하위 폴더 제외 ──
+# (md_guide, PERSON STORY, ref, 성경기반 게임 data, Claude outputs, .claude, .freebuff, 정치체계+지급, 잔여, release 등)
+/*/
+# 예외: 지도 영역 파일(OpenBible GeoJSON, CC BY 4.0)은 올림
+!/@geo/
+
+# ── 데이터베이스는 저장소에 넣지 않고 GitHub Releases 에 zip 으로 올림 (make_release.py) ──
+*.sqlite
+*.sqlite-journal
+*.db
+*.zip
+*.7z
+
+# ── 개인용 파일 ──
+backup.bat
+*.pyc
