@@ -3,6 +3,8 @@
 /*/
 # 예외: 지도 영역 파일(OpenBible GeoJSON, CC BY 4.0)은 올림
 !/@geo/
+# 예외: GitHub 설정(후원 버튼 FUNDING.yml)
+!/.github/
 
 # ── 데이터베이스는 저장소에 넣지 않고 GitHub Releases 에 zip 으로 올림 (make_release.py) ──
 *.sqlite

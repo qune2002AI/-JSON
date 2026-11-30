@@ -43,3 +43,6 @@ Theographic · STEPBible(TIPNR) · BibleData · OpenBible · UBS · Wikidata 의
 - 요세푸스 인물·관계는 성경 기록이 아닙니다 (관계 category = `extra-biblical`). 요세푸스 절 번호는 Sefaria 판 기준이라 표준 Whiston 번호와 1~2절 다를 수 있습니다.
 - Open Korean Bible 현대어판은 개역한글을 AI로 현대어로 풀어 쓴 데이터셋으로, 예배·교육용 번역본이 아닙니다.
 - 오류 제보는 Issues 로 부탁드립니다.
+
+## 후원
+이 프로젝트가 도움이 되었다면 [GitHub Sponsors](https://github.com/sponsors/qune2002AI)로 응원해 주세요. 후원금은 자료 보강(인물·지명·요세푸스·신·우상 등)과 앱 개선에 씁니다.
