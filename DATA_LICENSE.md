@@ -1,6 +1,6 @@
 # 데이터 라이선스 — CC BY-SA 4.0
 
-`theographic_bible_slim.sqlite`, `game_data.sqlite` (GitHub Releases 의 zip) 와 `@geo/ob/` 의 GeoJSON 은
+`theographic_bible_slim.sqlite`, `game_data.sqlite` (GitHub Releases 의 배포 파일) 와 `@geo/ob/` 의 GeoJSON 은
 **크리에이티브 커먼즈 저작자표시-동일조건변경허락 4.0 국제 (CC BY-SA 4.0)** 로 공개합니다.
 https://creativecommons.org/licenses/by-sa/4.0/deed.ko
 

@@ -17,8 +17,9 @@ Theographic · STEPBible(TIPNR) · BibleData · OpenBible · UBS · Wikidata 의
 
 ## 실행 (Windows)
 1. 저장소를 받습니다.
-2. **Releases** 에서 `theographic_bible_slim.zip` (필요하면 `game_data.zip` 도) 을 받아 `app.py` 옆에 둡니다. 압축을 풀지 않아도 됩니다.
-3. `run.bat` 을 실행합니다. Python·Flask 가 없으면 설치를 물어봅니다. 브라우저가 자동으로 열립니다.
+2. 오른쪽 **Releases** 에서 최신 DB 파일 `bible_db.7z` 를 받습니다.
+3. [7-Zip](https://www.7-zip.org) 으로 압축을 풀고, 나온 `theographic_bible_slim.sqlite` (게임 데이터를 쓰려면 `game_data.sqlite` 도) 를 `app.py` 와 **같은 폴더**에 둡니다.
+4. `run.bat` 을 실행합니다. Python·Flask 가 없으면 설치를 물어봅니다. 브라우저가 자동으로 열립니다.
 
 다른 OS: `pip install flask` 후 `python app.py`
 
@@ -26,7 +27,7 @@ Theographic · STEPBible(TIPNR) · BibleData · OpenBible · UBS · Wikidata 의
 | 파일 | 내용 |
 |---|---|
 | `app.py`, `run.bat` | 검색 앱 |
-| `make_release.py` | Releases 용 DB zip 만들기 (본문 칸 저작권 검사 포함) |
+| `make_release.py` | DB 배포 파일 만들기 (본문 칸 저작권 검사 포함 — zip으로 만들면 압축을 풀지 않고 `app.py` 옆에 두기만 해도 됨) |
 | `@geo/ob/` | 지도의 장소·지파 영역 다각형 (OpenBible.info GeoJSON, CC BY 4.0) |
 
 데이터 적재 스크립트·작업 규칙 문서·원 자료 사본은 저장소에 넣지 않았습니다. 결과는 Releases 의 DB 에 들어 있습니다.
